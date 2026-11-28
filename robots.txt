@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://barcode-label-generator-eight.vercel.app/sitemap.xml
